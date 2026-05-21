@@ -1,3 +1,9 @@
+# autor: Michel
+# data: 20/05/2026
+
+# Exemplo de função com parâmetro padrão 
+
+
 def saudacao_personalizadoP(nome, periodo = "dia"):
   if (periodo == "dia"):
     print(f"Bom {periodo}, {nome}")
@@ -8,6 +14,7 @@ def saudacao_personalizadoP(nome, periodo = "dia"):
   else:
     print("não teve saudação!")
     
+# função - retorna valor para ser utilizado posteriormente
 def saudacao_personalizadoF(nome, periodo = "dia"):
   if (periodo == "dia"):
     return f"Bom {periodo}, {nome}"
